@@ -1,0 +1,19 @@
+{
+  "values": [
+    {
+      "id": "biomesoplenty:empyreal_log",
+      "required": false
+    },
+    "chips_o_plenty:bundled_empyreal_log",
+    "chips_o_plenty:center_cut_empyreal_log",
+    "chips_o_plenty:damaged_empyreal_log",
+    "chips_o_plenty:edge_cut_empyreal_log",
+    "chips_o_plenty:firewood_empyreal_log",
+    "chips_o_plenty:flowering_empyreal_log",
+    "chips_o_plenty:mixed_empyreal_log",
+    "chips_o_plenty:nailed_empyreal_log",
+    "chips_o_plenty:overgrown_empyreal_log",
+    "chips_o_plenty:planked_empyreal_log",
+    "chips_o_plenty:reinforced_empyreal_log"
+  ]
+}

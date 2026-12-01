@@ -1,0 +1,39 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="chips_o_plenty"
+version="1.0.1-forge-1.20.1"
+displayName="Chips O' Plenty"
+description='''
+Chipped-style decorative variants for Biomes O' Plenty woods.
+'''
+authors="zdawson"
+credits="Variant designs after Chipped (theandrowww); wood bases from Biomes O' Plenty."
+
+[[dependencies.chips_o_plenty]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.chips_o_plenty]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.20.2)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.chips_o_plenty]]
+    modId="chipped"
+    mandatory=false
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.chips_o_plenty]]
+    modId="biomesoplenty"
+    mandatory=false
+    ordering="AFTER"
+    side="BOTH"

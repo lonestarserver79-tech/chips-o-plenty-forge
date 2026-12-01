@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "chips_o_plenty:block/knotted_stripped_umbran_log"
+    },
+    "axis=z": {
+      "model": "chips_o_plenty:block/knotted_stripped_umbran_log",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "chips_o_plenty:block/knotted_stripped_umbran_log",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

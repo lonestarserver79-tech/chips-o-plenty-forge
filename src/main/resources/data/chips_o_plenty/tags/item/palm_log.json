@@ -1,0 +1,31 @@
+{
+  "values": [
+    {
+      "id": "biomesoplenty:palm_log",
+      "required": false
+    },
+    "chips_o_plenty:bundled_palm_log",
+    "chips_o_plenty:center_cut_palm_log",
+    "chips_o_plenty:damaged_palm_log",
+    "chips_o_plenty:edge_cut_palm_log",
+    "chips_o_plenty:firewood_palm_log",
+    "chips_o_plenty:flowering_palm_log",
+    "chips_o_plenty:mixed_palm_log",
+    "chips_o_plenty:nailed_palm_log",
+    "chips_o_plenty:overgrown_palm_log",
+    "chips_o_plenty:planked_palm_log",
+    "chips_o_plenty:reinforced_palm_log",
+    "chips_o_plenty:palm_alt_log",
+    "chips_o_plenty:bundled_palm_alt_log",
+    "chips_o_plenty:center_cut_palm_alt_log",
+    "chips_o_plenty:damaged_palm_alt_log",
+    "chips_o_plenty:edge_cut_palm_alt_log",
+    "chips_o_plenty:firewood_palm_alt_log",
+    "chips_o_plenty:flowering_palm_alt_log",
+    "chips_o_plenty:mixed_palm_alt_log",
+    "chips_o_plenty:nailed_palm_alt_log",
+    "chips_o_plenty:overgrown_palm_alt_log",
+    "chips_o_plenty:planked_palm_alt_log",
+    "chips_o_plenty:reinforced_palm_alt_log"
+  ]
+}

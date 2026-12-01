@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "chips_o_plenty:block/layered_stripped_hellbark_log"
+    },
+    "axis=z": {
+      "model": "chips_o_plenty:block/layered_stripped_hellbark_log",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "chips_o_plenty:block/layered_stripped_hellbark_log",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

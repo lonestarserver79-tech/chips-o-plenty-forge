@@ -1,0 +1,15 @@
+{
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "empty": "chips_o_plenty:block/ctm/crated_palm_alt_planks/0",
+    "vertical": "chips_o_plenty:block/ctm/crated_palm_alt_planks/1",
+    "horizontal": "chips_o_plenty:block/ctm/crated_palm_alt_planks/2",
+    "center": "chips_o_plenty:block/ctm/crated_palm_alt_planks/3",
+    "particle": "chips_o_plenty:block/crated_palm_alt_planks"
+  },
+  "variants": {
+    "": {
+      "model": "chips_o_plenty:block/crated_palm_alt_planks"
+    }
+  }
+}

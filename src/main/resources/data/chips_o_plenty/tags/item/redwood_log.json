@@ -1,0 +1,31 @@
+{
+  "values": [
+    {
+      "id": "biomesoplenty:redwood_log",
+      "required": false
+    },
+    "chips_o_plenty:bundled_redwood_log",
+    "chips_o_plenty:center_cut_redwood_log",
+    "chips_o_plenty:damaged_redwood_log",
+    "chips_o_plenty:edge_cut_redwood_log",
+    "chips_o_plenty:firewood_redwood_log",
+    "chips_o_plenty:flowering_redwood_log",
+    "chips_o_plenty:mixed_redwood_log",
+    "chips_o_plenty:nailed_redwood_log",
+    "chips_o_plenty:overgrown_redwood_log",
+    "chips_o_plenty:planked_redwood_log",
+    "chips_o_plenty:reinforced_redwood_log",
+    "chips_o_plenty:redwood_alt_log",
+    "chips_o_plenty:bundled_redwood_alt_log",
+    "chips_o_plenty:center_cut_redwood_alt_log",
+    "chips_o_plenty:damaged_redwood_alt_log",
+    "chips_o_plenty:edge_cut_redwood_alt_log",
+    "chips_o_plenty:firewood_redwood_alt_log",
+    "chips_o_plenty:flowering_redwood_alt_log",
+    "chips_o_plenty:mixed_redwood_alt_log",
+    "chips_o_plenty:nailed_redwood_alt_log",
+    "chips_o_plenty:overgrown_redwood_alt_log",
+    "chips_o_plenty:planked_redwood_alt_log",
+    "chips_o_plenty:reinforced_redwood_alt_log"
+  ]
+}

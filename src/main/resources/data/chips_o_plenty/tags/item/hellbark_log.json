@@ -1,0 +1,19 @@
+{
+  "values": [
+    {
+      "id": "biomesoplenty:hellbark_log",
+      "required": false
+    },
+    "chips_o_plenty:bundled_hellbark_log",
+    "chips_o_plenty:center_cut_hellbark_log",
+    "chips_o_plenty:damaged_hellbark_log",
+    "chips_o_plenty:edge_cut_hellbark_log",
+    "chips_o_plenty:firewood_hellbark_log",
+    "chips_o_plenty:flowering_hellbark_log",
+    "chips_o_plenty:mixed_hellbark_log",
+    "chips_o_plenty:nailed_hellbark_log",
+    "chips_o_plenty:overgrown_hellbark_log",
+    "chips_o_plenty:planked_hellbark_log",
+    "chips_o_plenty:reinforced_hellbark_log"
+  ]
+}

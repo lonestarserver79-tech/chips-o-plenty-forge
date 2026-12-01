@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "chips_o_plenty:block/flowering_palm_log"
+    },
+    "axis=z": {
+      "model": "chips_o_plenty:block/flowering_palm_log",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "chips_o_plenty:block/flowering_palm_log",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

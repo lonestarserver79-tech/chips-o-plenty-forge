@@ -1,0 +1,31 @@
+{
+  "values": [
+    {
+      "id": "biomesoplenty:willow_log",
+      "required": false
+    },
+    "chips_o_plenty:bundled_willow_log",
+    "chips_o_plenty:center_cut_willow_log",
+    "chips_o_plenty:damaged_willow_log",
+    "chips_o_plenty:edge_cut_willow_log",
+    "chips_o_plenty:firewood_willow_log",
+    "chips_o_plenty:flowering_willow_log",
+    "chips_o_plenty:mixed_willow_log",
+    "chips_o_plenty:nailed_willow_log",
+    "chips_o_plenty:overgrown_willow_log",
+    "chips_o_plenty:planked_willow_log",
+    "chips_o_plenty:reinforced_willow_log",
+    "chips_o_plenty:willow_alt_log",
+    "chips_o_plenty:bundled_willow_alt_log",
+    "chips_o_plenty:center_cut_willow_alt_log",
+    "chips_o_plenty:damaged_willow_alt_log",
+    "chips_o_plenty:edge_cut_willow_alt_log",
+    "chips_o_plenty:firewood_willow_alt_log",
+    "chips_o_plenty:flowering_willow_alt_log",
+    "chips_o_plenty:mixed_willow_alt_log",
+    "chips_o_plenty:nailed_willow_alt_log",
+    "chips_o_plenty:overgrown_willow_alt_log",
+    "chips_o_plenty:planked_willow_alt_log",
+    "chips_o_plenty:reinforced_willow_alt_log"
+  ]
+}

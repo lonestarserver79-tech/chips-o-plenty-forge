@@ -1,0 +1,31 @@
+{
+  "values": [
+    {
+      "id": "biomesoplenty:jacaranda_log",
+      "required": false
+    },
+    "chips_o_plenty:bundled_jacaranda_log",
+    "chips_o_plenty:center_cut_jacaranda_log",
+    "chips_o_plenty:damaged_jacaranda_log",
+    "chips_o_plenty:edge_cut_jacaranda_log",
+    "chips_o_plenty:firewood_jacaranda_log",
+    "chips_o_plenty:flowering_jacaranda_log",
+    "chips_o_plenty:mixed_jacaranda_log",
+    "chips_o_plenty:nailed_jacaranda_log",
+    "chips_o_plenty:overgrown_jacaranda_log",
+    "chips_o_plenty:planked_jacaranda_log",
+    "chips_o_plenty:reinforced_jacaranda_log",
+    "chips_o_plenty:jacaranda_alt_log",
+    "chips_o_plenty:bundled_jacaranda_alt_log",
+    "chips_o_plenty:center_cut_jacaranda_alt_log",
+    "chips_o_plenty:damaged_jacaranda_alt_log",
+    "chips_o_plenty:edge_cut_jacaranda_alt_log",
+    "chips_o_plenty:firewood_jacaranda_alt_log",
+    "chips_o_plenty:flowering_jacaranda_alt_log",
+    "chips_o_plenty:mixed_jacaranda_alt_log",
+    "chips_o_plenty:nailed_jacaranda_alt_log",
+    "chips_o_plenty:overgrown_jacaranda_alt_log",
+    "chips_o_plenty:planked_jacaranda_alt_log",
+    "chips_o_plenty:reinforced_jacaranda_alt_log"
+  ]
+}

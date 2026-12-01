@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "chips_o_plenty:block/knotted_stripped_jacaranda_log_top",
+    "side": "chips_o_plenty:block/knotted_stripped_jacaranda_log"
+  }
+}

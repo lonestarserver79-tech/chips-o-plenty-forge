@@ -1,0 +1,43 @@
+{
+  "values": [
+    {
+      "id": "biomesoplenty:stripped_redwood_log",
+      "required": false
+    },
+    "chips_o_plenty:carved_stripped_redwood_log",
+    "chips_o_plenty:chipped_stripped_redwood_log",
+    "chips_o_plenty:d_sign_stripped_redwood_log",
+    "chips_o_plenty:edged_stripped_redwood_log",
+    "chips_o_plenty:f_sign_stripped_redwood_log",
+    "chips_o_plenty:i_sign_stripped_redwood_log",
+    "chips_o_plenty:k_sign_stripped_redwood_log",
+    "chips_o_plenty:knotted_stripped_redwood_log",
+    "chips_o_plenty:l_sign_stripped_redwood_log",
+    "chips_o_plenty:layered_stripped_redwood_log",
+    "chips_o_plenty:lumpy_stripped_redwood_log",
+    "chips_o_plenty:m_sign_stripped_redwood_log",
+    "chips_o_plenty:patient_stripped_redwood_log",
+    "chips_o_plenty:reinforced_stripped_redwood_log",
+    "chips_o_plenty:sign_stripped_redwood_log",
+    "chips_o_plenty:stern_stripped_redwood_log",
+    "chips_o_plenty:wise_stripped_redwood_log",
+    "chips_o_plenty:stripped_redwood_alt_log",
+    "chips_o_plenty:carved_stripped_redwood_alt_log",
+    "chips_o_plenty:chipped_stripped_redwood_alt_log",
+    "chips_o_plenty:d_sign_stripped_redwood_alt_log",
+    "chips_o_plenty:edged_stripped_redwood_alt_log",
+    "chips_o_plenty:f_sign_stripped_redwood_alt_log",
+    "chips_o_plenty:i_sign_stripped_redwood_alt_log",
+    "chips_o_plenty:k_sign_stripped_redwood_alt_log",
+    "chips_o_plenty:knotted_stripped_redwood_alt_log",
+    "chips_o_plenty:l_sign_stripped_redwood_alt_log",
+    "chips_o_plenty:layered_stripped_redwood_alt_log",
+    "chips_o_plenty:lumpy_stripped_redwood_alt_log",
+    "chips_o_plenty:m_sign_stripped_redwood_alt_log",
+    "chips_o_plenty:patient_stripped_redwood_alt_log",
+    "chips_o_plenty:reinforced_stripped_redwood_alt_log",
+    "chips_o_plenty:sign_stripped_redwood_alt_log",
+    "chips_o_plenty:stern_stripped_redwood_alt_log",
+    "chips_o_plenty:wise_stripped_redwood_alt_log"
+  ]
+}

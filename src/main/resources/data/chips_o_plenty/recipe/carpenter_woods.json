@@ -1,0 +1,128 @@
+{
+  "type": "chipped:workbench",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "chipped"
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "chips_o_plenty:fir_planks"
+    },
+    {
+      "tag": "chips_o_plenty:fir_log"
+    },
+    {
+      "tag": "chips_o_plenty:stripped_fir_log"
+    },
+    {
+      "tag": "chips_o_plenty:dead_planks"
+    },
+    {
+      "tag": "chips_o_plenty:dead_log"
+    },
+    {
+      "tag": "chips_o_plenty:stripped_dead_log"
+    },
+    {
+      "tag": "chips_o_plenty:pine_planks"
+    },
+    {
+      "tag": "chips_o_plenty:pine_log"
+    },
+    {
+      "tag": "chips_o_plenty:stripped_pine_log"
+    },
+    {
+      "tag": "chips_o_plenty:willow_planks"
+    },
+    {
+      "tag": "chips_o_plenty:willow_log"
+    },
+    {
+      "tag": "chips_o_plenty:stripped_willow_log"
+    },
+    {
+      "tag": "chips_o_plenty:maple_planks"
+    },
+    {
+      "tag": "chips_o_plenty:maple_log"
+    },
+    {
+      "tag": "chips_o_plenty:stripped_maple_log"
+    },
+    {
+      "tag": "chips_o_plenty:redwood_planks"
+    },
+    {
+      "tag": "chips_o_plenty:redwood_log"
+    },
+    {
+      "tag": "chips_o_plenty:stripped_redwood_log"
+    },
+    {
+      "tag": "chips_o_plenty:mahogany_planks"
+    },
+    {
+      "tag": "chips_o_plenty:mahogany_log"
+    },
+    {
+      "tag": "chips_o_plenty:stripped_mahogany_log"
+    },
+    {
+      "tag": "chips_o_plenty:jacaranda_planks"
+    },
+    {
+      "tag": "chips_o_plenty:jacaranda_log"
+    },
+    {
+      "tag": "chips_o_plenty:stripped_jacaranda_log"
+    },
+    {
+      "tag": "chips_o_plenty:palm_planks"
+    },
+    {
+      "tag": "chips_o_plenty:palm_log"
+    },
+    {
+      "tag": "chips_o_plenty:stripped_palm_log"
+    },
+    {
+      "tag": "chips_o_plenty:umbran_planks"
+    },
+    {
+      "tag": "chips_o_plenty:umbran_log"
+    },
+    {
+      "tag": "chips_o_plenty:stripped_umbran_log"
+    },
+    {
+      "tag": "chips_o_plenty:hellbark_planks"
+    },
+    {
+      "tag": "chips_o_plenty:hellbark_log"
+    },
+    {
+      "tag": "chips_o_plenty:stripped_hellbark_log"
+    },
+    {
+      "tag": "chips_o_plenty:magic_planks"
+    },
+    {
+      "tag": "chips_o_plenty:magic_log"
+    },
+    {
+      "tag": "chips_o_plenty:stripped_magic_log"
+    },
+    {
+      "tag": "chips_o_plenty:empyreal_planks"
+    },
+    {
+      "tag": "chips_o_plenty:empyreal_log"
+    },
+    {
+      "tag": "chips_o_plenty:stripped_empyreal_log"
+    }
+  ]
+}

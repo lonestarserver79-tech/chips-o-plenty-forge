@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "chips_o_plenty:block/overgrown_mahogany_alt_log_top",
+    "side": "chips_o_plenty:block/overgrown_mahogany_alt_log"
+  }
+}

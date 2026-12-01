@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "chips_o_plenty:block/stern_stripped_fir_log"
+    },
+    "axis=z": {
+      "model": "chips_o_plenty:block/stern_stripped_fir_log",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "chips_o_plenty:block/stern_stripped_fir_log",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

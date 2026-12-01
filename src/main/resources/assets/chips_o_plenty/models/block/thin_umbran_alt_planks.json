@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "chips_o_plenty:block/thin_umbran_alt_planks"
+  }
+}

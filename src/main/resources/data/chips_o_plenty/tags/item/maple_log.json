@@ -1,0 +1,19 @@
+{
+  "values": [
+    {
+      "id": "biomesoplenty:maple_log",
+      "required": false
+    },
+    "chips_o_plenty:bundled_maple_log",
+    "chips_o_plenty:center_cut_maple_log",
+    "chips_o_plenty:damaged_maple_log",
+    "chips_o_plenty:edge_cut_maple_log",
+    "chips_o_plenty:firewood_maple_log",
+    "chips_o_plenty:flowering_maple_log",
+    "chips_o_plenty:mixed_maple_log",
+    "chips_o_plenty:nailed_maple_log",
+    "chips_o_plenty:overgrown_maple_log",
+    "chips_o_plenty:planked_maple_log",
+    "chips_o_plenty:reinforced_maple_log"
+  ]
+}
